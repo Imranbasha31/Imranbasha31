@@ -1,124 +1,175 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Imran%20Basha&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20QA%20%26%20Testing&descAlignY=58&descSize=18" width="100%" alt="Imran Basha banner"/>
+`OPEN TO WORK · AVAILABLE IMMEDIATELY`
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Building+reliable+REST+APIs+with+Java+%26+Spring+Boot;Testing+software+like+a+QA%2C+building+it+like+an+engineer;Open+to+Java+Backend%2C+QA+and+Business+Analyst+roles" alt="Typing intro"/></a>
+# Hello — it's Imran.
 
-<br/>
+### A Java Backend Developer based in Chennai, India.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://imran-basha-dev-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imranbasha021)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bashaimran021@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)](https://www.linkedin.com/in/imranbasha021)
+2026 B.Sc. Computer Science graduate with 6–8 months of hands-on training at QSpiders —
+building and validating backend services with Java, Spring Boot, Hibernate, REST APIs,
+MySQL and MongoDB.
 
-<img src="https://komarev.com/ghpvc/?username=Imranbasha31&label=Profile%20views&color=2563EB&style=flat-square" alt="Profile views"/>
+Open to **backend development** · **QA / software testing** · **Business Analysis**
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```java
-public class ImranBasha {
-    String role        = "Java Backend Developer (Fresher)";
-    String education   = "B.Sc. Computer Science, The New College, Chennai (2026)";
-    String training    = "QSpiders — Java, Spring Boot, REST APIs, Databases";
-    String[] stack     = {"Java", "Spring Boot", "Spring AI", "SQL", "MySQL", "Docker"};
-    String[] alsoGoodAt= {"Manual & API Testing", "Postman", "JUnit", "Git & GitHub"};
-    String location    = "Chennai, India — open to relocate";
-    String status      = "Immediate joiner · Open to Backend / QA / BA roles";
-}
-```
-
-- 🎓 **2026 B.Sc. Computer Science** graduate with 6–8 months of hands-on training at **QSpiders, Chennai**
-- 🔧 I build **database-driven backend systems** — clean APIs, role-based access, validation and proper error handling
-- 🧪 I test what I build: **50+ test scenarios** and **8 critical bugs** found & fixed on my flagship project
-- 🌱 Currently levelling up in **System Design, DSA, Microservices, Docker & Kubernetes**
-- 🤝 Open to **Java Backend Developer, QA / Software Testing and Business Analyst** fresher roles
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,postgres&theme=dark" alt="Backend skills"/>
-
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Testing, Tools & DevOps**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,postman,idea,vscode&theme=dark" alt="Tools"/>
-
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Manual Testing](https://img.shields.io/badge/Manual%20Testing-1D4ED8?style=for-the-badge)
-![API Testing](https://img.shields.io/badge/API%20Testing-06B6D4?style=for-the-badge)
-
-**Frontend (project work)**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="Frontend skills"/>
+[Portfolio ↗](https://imran-basha-dev-portfolio.vercel.app/) &nbsp;·&nbsp;
+[LinkedIn ↗](https://www.linkedin.com/in/imranbasha021) &nbsp;·&nbsp;
+[Email ↗](mailto:bashaimran021@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it does | Tech |
-|:---|:---|:---|
-| 🔗 [**LinkMetrics API**](https://github.com/Imranbasha31/linkmetrics-api) | URL shortener with custom aliases, link expiry, click analytics & referrer tracking. Base62 short codes, clean JSON errors, Docker + CI. | Java 17 · Spring Boot 3 · JPA · H2/MySQL |
-| 🤖 [**HireReady Spring AI**](https://github.com/Imranbasha31/hireready-spring-ai) | AI resume-vs-job-description matcher with match score, missing-skill detection & interview-question generator. Runs fully free on local Ollama. | Java 21 · Spring Boot 4 · Spring AI · Ollama |
-| ✅ [**ApprovIQ**](https://github.com/Imranbasha31/ApproveIQ) | Digital leave-approval system with Employee / Manager / HR role-based access and multi-stage approvals. 50+ test scenarios, 8 critical bugs fixed. | Java · Spring Boot · Hibernate · MongoDB · REST |
-| 🎓 [**Student Result Management**](https://github.com/Imranbasha31/Student-Result-Management-System-) | Desktop app with Admin/Student portals and full CRUD through JDBC PreparedStatements. | Java · Swing/AWT · JDBC · MySQL |
-| 🌐 [**Developer Portfolio**](https://imran-basha-dev-portfolio.vercel.app/) | Minimal, fast personal portfolio with dark/light mode, project case studies & skills marquee. | HTML · CSS · JavaScript · Vercel |
-
-<div align="center">
-
-[![LinkMetrics API](https://github-readme-stats.vercel.app/api/pin/?username=Imranbasha31&repo=linkmetrics-api&theme=tokyonight&hide_border=true)](https://github.com/Imranbasha31/linkmetrics-api)
-[![HireReady Spring AI](https://github-readme-stats.vercel.app/api/pin/?username=Imranbasha31&repo=hireready-spring-ai&theme=tokyonight&hide_border=true)](https://github.com/Imranbasha31/hireready-spring-ai)
-
-</div>
+| **50+** | **8** | **100%** | **300+** |
+|:---:|:---:|:---:|:---:|
+| API test scenarios | Critical bugs resolved | Data accuracy | Symposium participants organised |
 
 ---
 
-## 📊 GitHub Stats
+## About
 
-<div align="center">
+### Building reliable backend systems, carefully tested.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Imranbasha31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imranbasha31&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+Clean architecture, tested APIs, and data you can trust — that's the standard I hold every project to.
 
-<br/>
+I'm a 2026 B.Sc. Computer Science graduate from The New College, Chennai, trained as a
+software developer at QSpiders. I build backend services with Java, Spring Boot, Hibernate ORM
+and JDBC, and I validate them just as carefully — role-based access, CRUD flows, and edge
+cases included.
 
-<img src="https://streak-stats.demolab.com/?user=Imranbasha31&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+On ApprovIQ, my digital leave approval system, I implemented RBAC across employee, manager
+and HR roles, ran 50+ API test scenarios with 100% data accuracy, and resolved eight critical
+defects ahead of deadline. I'm now deepening my skills in microservices, Docker, Kubernetes
+and Microsoft Azure while applying for fresher and intern roles.
 
-</div>
+*Clean, layered architecture · Test-first mindset · Fast, eager learner*
+
+#### At a glance
+
+| | |
+|:---|:---|
+| **Core stack** | Java · Spring Boot · Spring AI |
+| **Databases** | MySQL · MongoDB · SQL |
+| **Testing** | Postman · JUnit · Manual & API testing |
+| **Cloud & DevOps** | Azure · Docker · Kubernetes · GitHub Actions |
+| **Languages** | Tamil · English · Hindi |
+| **Location** | Chennai, India — open to relocate |
 
 ---
 
-## 🎯 Currently Focused On
+## Work
 
-- 🏗️ Designing **robust REST APIs** and backend system design
-- 🧩 **DSA practice** — pattern-based problem solving for interviews
-- ☁️ **Docker, Kubernetes, CI/CD** and cloud-native development
-- 🧪 Stronger **automated testing** with JUnit & API test design
+### Selected projects
+
+Real projects, built and tested end to end.
+
+#### [LinkMetrics API ↗](https://github.com/Imranbasha31/linkmetrics-api)
+**URL Shortener with Click Analytics**
+
+Short links with custom aliases and expiry, redirect tracking with referrer and user-agent
+analytics, and consistent JSON error handling. Short codes are Base62-encoded database IDs —
+collision-free by design.
+
+`Java 17` `Spring Boot 3` `Spring Data JPA` `H2 / MySQL` `Docker` `JUnit`
+
+#### [HireReady Spring AI ↗](https://github.com/Imranbasha31/hireready-spring-ai)
+**AI Resume & Job-Description Matcher**
+
+Scores a resume against a job description, surfaces matched and missing skills, and generates
+interview questions — grounded by a deterministic skill scanner so the AI never invents
+experience. Runs fully free on a local Ollama model, no API key needed.
+
+`Java 21` `Spring Boot 4` `Spring AI` `Ollama` `REST APIs`
+
+#### [ApprovIQ ↗](https://github.com/Imranbasha31/ApproveIQ)
+**Digital Leave Approval System**
+
+A role-based leave management backend where employees apply, managers approve, and HR
+oversees — secured with RBAC across three roles and exposed through clean RESTful APIs.
+50+ end-to-end API test scenarios in Postman · 8 critical defects found and resolved ·
+100% data accuracy.
+
+`Java` `Spring Boot` `Hibernate` `MongoDB` `REST` `Postman`
+
+#### [Student Result Management ↗](https://github.com/Imranbasha31/Student-Result-Management-System-)
+**Desktop CRUD Application**
+
+A layered desktop application for managing student records and results, with separate Admin
+and Student portals and safe, parameterised database access throughout — full CRUD via JDBC
+PreparedStatements, no SQL injection.
+
+`Java` `Swing / AWT` `JDBC` `MySQL` `OOP`
+
+---
+
+## Services
+
+### What I can do for your team
+
+Backend development with a tester's eye for quality — and the cloud basics to ship it.
+
+**01 — Backend Development**
+Java and Spring Boot services with Hibernate ORM, layered MVC architecture, dependency
+injection and clean, maintainable code.
+
+**02 — REST API Development & Testing**
+Designing RESTful endpoints and validating them thoroughly — status codes, auth, CRUD flows
+and edge cases in Postman and JUnit.
+
+**03 — QA & Manual Testing**
+Test cases, bug reports and regression checks with a user's mindset — including low-end
+devices and unreliable networks.
+
+**04 — Cloud & DevOps Basics**
+Microsoft Azure fundamentals, Docker containers, Kubernetes basics and Git/GitHub workflows
+for shipping with confidence.
+
+---
+
+## Skills
+
+| Backend | Testing & QA | Cloud & DevOps | Tools & Practices |
+|:---|:---|:---|:---|
+| Core Java — *Strong* | API Testing (Postman) — *Strong* | Microservices — *Foundational* | OOP & Design Basics — *Strong* |
+| Spring Boot & MVC — *Strong* | Manual Testing — *Strong* | Docker — *Foundational* | Git & GitHub — *Proficient* |
+| REST APIs — *Strong* | CRUD Validation — *Strong* | Microsoft Azure — *Foundational* | DSA — *Proficient* |
+| Hibernate / JDBC — *Proficient* | Debugging — *Proficient* | Kubernetes — *Foundational* | Agile / SDLC — *Proficient* |
+| MySQL · SQL — *Proficient* | JUnit — *Working* | CI/CD — *Working* | Dependency Injection — *Proficient* |
+| MongoDB — *Working* | | | |
+
+---
+
+## Journey
+
+**Software Developer Trainee — QSpiders, Chennai**
+Hands-on training in Core Java, Spring Boot, Hibernate, JDBC, REST APIs and SQL — building
+and testing complete backend applications end to end.
+
+**Department Secretary — Technical Symposium, The New College**
+Led a team of 10 to organise a department technical symposium with 300+ participants —
+planning, coordination and on-the-day execution.
+
+**B.Sc. Computer Science — The New College, Chennai (2026)**
+Foundations in data structures, algorithms, OOP, databases, operating systems and software
+engineering.
+
+*2025 · QSpiders — Java & OOP Training* &nbsp;·&nbsp; *2025 · Udemy — Spring Boot & Hibernate Workshop*
 
 ---
 
 <div align="center">
 
-### 💬 Let's Connect
+### Let's discuss your opportunity
 
-📍 Chennai, India · ✉️ [bashaimran021@gmail.com](mailto:bashaimran021@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/imranbasha021) · 🌐 [Portfolio](https://imran-basha-dev-portfolio.vercel.app/)
+Full-stack / Java development, QA & software testing, or Business Analysis —
+I'm ready to start immediately, in Chennai or remote.
 
-**Build. Test. Learn. Improve. Repeat.** 🚀
+**[Get in touch ↗](mailto:bashaimran021@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%" alt="Footer"/>
+[Portfolio](https://imran-basha-dev-portfolio.vercel.app/) ·
+[LinkedIn](https://www.linkedin.com/in/imranbasha021) ·
+[GitHub](https://github.com/Imranbasha31)
+
+*Build. Test. Learn. Improve. Repeat.*
 
 </div>
