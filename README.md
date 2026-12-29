@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1D4ED8,100:06B6D4&height=200&section=header&text=Hello%20%E2%80%94%20it%27s%20Imran.&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Java%20Backend%20Developer%20%C2%B7%20Chennai%2C%20India&descAlignY=62&descSize=17" width="100%" alt="Imran Basha"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=680&lines=Building+reliable+REST+APIs+with+Java+%26+Spring+Boot;Testing+software+like+a+QA%2C+building+it+like+an+engineer;Backend+%E2%80%A2+QA+%2F+Testing+%E2%80%A2+Business+Analysis" alt="Intro animation"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=680&lines=Building+reliable+REST+APIs+with+Java+%26+Spring+Boot;Testing+software+like+a+QA%2C+building+it+like+an+engineer;Backend+%E2%80%A2+QA+%2F+Testing+%E2%80%A2+Business+Analysis" alt="Intro animation"/></a>
 
 <br/>
 
@@ -64,7 +64,7 @@ project to.
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=700&color=06B6D4&center=true&vCenter=true&width=620&lines=Java+%E2%80%A2+Spring+Boot+%E2%80%A2+REST+APIs;SQL+%E2%80%A2+MySQL+%E2%80%A2+MongoDB;Postman+%E2%80%A2+JUnit+%E2%80%A2+API+Testing;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Azure" alt="Skills animation"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=700&color=06B6D4&center=true&vCenter=true&width=620&lines=Java+%E2%80%A2+Spring+Boot+%E2%80%A2+REST+APIs;SQL+%E2%80%A2+MySQL+%E2%80%A2+MongoDB;Postman+%E2%80%A2+JUnit+%E2%80%A2+API+Testing;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Azure" alt="Skills animation"/></a>
 
 </div>
 
@@ -162,8 +162,8 @@ Data structures, algorithms, OOP, databases, operating systems and software engi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Imranbasha31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imranbasha31&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Imranbasha31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Imranbasha31&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages"/>
 
 <br/>
 
