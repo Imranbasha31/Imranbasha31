@@ -137,8 +137,50 @@ for shipping with confidence.
 
 ## Skills
 
-| Backend | Testing & QA | Cloud & DevOps | Tools & Practices |
-|:---|:---|:---|:---|
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=2563EB&center=true&vCenter=true&width=640&lines=Java+%E2%80%A2+Spring+Boot+%E2%80%A2+REST+APIs;SQL+%E2%80%A2+MySQL+%E2%80%A2+MongoDB;Postman+%E2%80%A2+JUnit+%E2%80%A2+API+Testing;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Azure" alt="Skills typing animation"/></a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,mongodb&theme=dark&perline=6" alt="Backend icons"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,postman&theme=dark&perline=6" alt="DevOps and testing icons"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,idea&theme=dark&perline=6" alt="Frontend and tools icons"/>
+
+</div>
+
+<br/>
+
+| Skill | Level | |
+|:---|:---|:---|
+| ☕ Core Java | **Strong** | ![90%](https://geps.dev/progress/90?dangerColor=2563EB&warningColor=2563EB&successColor=2563EB) |
+| 🍃 Spring Boot & MVC | **Strong** | ![88%](https://geps.dev/progress/88?dangerColor=2563EB&warningColor=2563EB&successColor=2563EB) |
+| 🔌 REST APIs | **Strong** | ![90%](https://geps.dev/progress/90?dangerColor=2563EB&warningColor=2563EB&successColor=2563EB) |
+| 🧪 API Testing · Postman | **Strong** | ![90%](https://geps.dev/progress/90?dangerColor=06B6D4&warningColor=06B6D4&successColor=06B6D4) |
+| 🐛 Manual Testing & Debugging | **Strong** | ![88%](https://geps.dev/progress/88?dangerColor=06B6D4&warningColor=06B6D4&successColor=06B6D4) |
+| 🗄️ MySQL · SQL | **Proficient** | ![80%](https://geps.dev/progress/80?dangerColor=1D4ED8&warningColor=1D4ED8&successColor=1D4ED8) |
+| 🧬 Hibernate / JDBC | **Proficient** | ![78%](https://geps.dev/progress/78?dangerColor=1D4ED8&warningColor=1D4ED8&successColor=1D4ED8) |
+| 🌿 Git & GitHub | **Proficient** | ![80%](https://geps.dev/progress/80?dangerColor=1D4ED8&warningColor=1D4ED8&successColor=1D4ED8) |
+| 🧩 DSA & OOP | **Proficient** | ![75%](https://geps.dev/progress/75?dangerColor=1D4ED8&warningColor=1D4ED8&successColor=1D4ED8) |
+| 🐳 Docker · Kubernetes · Azure | **Foundational** | ![60%](https://geps.dev/progress/60?dangerColor=64748B&warningColor=64748B&successColor=64748B) |
+| ⚙️ JUnit · CI/CD | **Working** | ![65%](https://geps.dev/progress/65?dangerColor=64748B&warningColor=64748B&successColor=64748B) |
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-0F172A?style=for-the-badge&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+</div>
+
+---|:---|:---|:---|
 | Core Java — *Strong* | API Testing (Postman) — *Strong* | Microservices — *Foundational* | OOP & Design Basics — *Strong* |
 | Spring Boot & MVC — *Strong* | Manual Testing — *Strong* | Docker — *Foundational* | Git & GitHub — *Proficient* |
 | REST APIs — *Strong* | CRUD Validation — *Strong* | Microsoft Azure — *Foundational* | DSA — *Proficient* |
