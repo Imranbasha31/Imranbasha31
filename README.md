@@ -1,7 +1,5 @@
 <div align="center">
 
-`OPEN TO WORK · AVAILABLE IMMEDIATELY`
-
 # Hello — it's Imran.
 
 ### A Java Backend Developer based in Chennai, India.
@@ -10,7 +8,7 @@
 building and validating backend services with Java, Spring Boot, Hibernate, REST APIs,
 MySQL and MongoDB.
 
-Open to **backend development** · **QA / software testing** · **Business Analysis**
+Focused on **backend development** · **QA / software testing** · **Business Analysis**
 
 [Portfolio ↗](https://imran-basha-dev-portfolio.vercel.app/) &nbsp;·&nbsp;
 [LinkedIn ↗](https://www.linkedin.com/in/imranbasha021) &nbsp;·&nbsp;
@@ -54,6 +52,17 @@ and Microsoft Azure while applying for fresher and intern roles.
 | **Cloud & DevOps** | Azure · Docker · Kubernetes · GitHub Actions |
 | **Languages** | Tamil · English · Hindi |
 | **Location** | Chennai, India — open to relocate |
+
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,postgres,hibernate&theme=dark" alt="Backend stack"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,postman,idea,vscode&theme=dark" alt="Tools stack"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="Frontend stack"/>
+
+</div>
 
 ---
 
