@@ -162,8 +162,16 @@ Data structures, algorithms, OOP, databases, operating systems and software engi
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Imranbasha31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Imranbasha31&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Imranbasha31&theme=tokyonight" alt="GitHub profile details"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Imranbasha31&theme=tokyonight" alt="Repositories per language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Imranbasha31&theme=tokyonight" alt="Most commit language"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Imranbasha31&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
 
 <br/>
 
