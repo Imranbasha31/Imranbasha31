@@ -1,64 +1,124 @@
 <div align="center">
 
-# Hi, I'm Imran Basha 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Imran%20Basha&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20QA%20%26%20Testing&descAlignY=58&descSize=18" width="100%" alt="Imran Basha banner"/>
 
-### Java & Backend Developer | Full-Stack Projects | B.Sc. Computer Science (2026)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Building+reliable+REST+APIs+with+Java+%26+Spring+Boot;Testing+software+like+a+QA%2C+building+it+like+an+engineer;Open+to+Java+Backend%2C+QA+and+Business+Analyst+roles" alt="Typing intro"/></a>
 
-I enjoy building reliable APIs, database-driven applications and practical software that solves real problems.
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://imran-basha-dev-portfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imranbasha021) [![Open to work](https://img.shields.io/badge/Open%20to%20work-15803D?style=for-the-badge)](https://www.linkedin.com/in/imranbasha021)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://imran-basha-dev-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imranbasha021)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bashaimran021@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)](https://www.linkedin.com/in/imranbasha021)
+
+<img src="https://komarev.com/ghpvc/?username=Imranbasha31&label=Profile%20views&color=2563EB&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About me
+## 👨‍💻 About Me
 
-- 🎓 B.Sc. Computer Science graduate, The New College, Chennai (2026).
-- 💻 Completed hands-on software development training at QSpiders, focusing on Java, Spring Boot, REST APIs and databases.
-- 🔧 Interested in backend engineering, clean code, software testing and cloud-native development.
-- 🌱 Currently deepening my knowledge of system design, microservices, Docker, Kubernetes and CI/CD.
-- 🤝 Open to entry-level software engineering, Java/backend and full-stack opportunities.
+```java
+public class ImranBasha {
+    String role        = "Java Backend Developer (Fresher)";
+    String education   = "B.Sc. Computer Science, The New College, Chennai (2026)";
+    String training    = "QSpiders — Java, Spring Boot, REST APIs, Databases";
+    String[] stack     = {"Java", "Spring Boot", "Spring AI", "SQL", "MySQL", "Docker"};
+    String[] alsoGoodAt= {"Manual & API Testing", "Postman", "JUnit", "Git & GitHub"};
+    String location    = "Chennai, India — open to relocate";
+    String status      = "Immediate joiner · Open to Backend / QA / BA roles";
+}
+```
 
-## Technical toolkit
+- 🎓 **2026 B.Sc. Computer Science** graduate with 6–8 months of hands-on training at **QSpiders, Chennai**
+- 🔧 I build **database-driven backend systems** — clean APIs, role-based access, validation and proper error handling
+- 🧪 I test what I build: **50+ test scenarios** and **8 critical bugs** found & fixed on my flagship project
+- 🌱 Currently levelling up in **System Design, DSA, Microservices, Docker & Kubernetes**
+- 🤝 Open to **Java Backend Developer, QA / Software Testing and Business Analyst** fresher roles
 
-**Backend & databases**
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+## 🛠️ Tech Stack
 
-**Frontend & application development**
+<div align="center">
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+**Backend & Databases**
 
-**Testing, developer tools & cloud foundations**
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,postgres&theme=dark" alt="Backend skills"/>
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## Featured projects
+**Testing, Tools & DevOps**
 
-| Project | What it does | Technology |
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,postman,idea,vscode&theme=dark" alt="Tools"/>
+
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Manual Testing](https://img.shields.io/badge/Manual%20Testing-1D4ED8?style=for-the-badge)
+![API Testing](https://img.shields.io/badge/API%20Testing-06B6D4?style=for-the-badge)
+
+**Frontend (project work)**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="Frontend skills"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
 |:---|:---|:---|
-| [**ApproveIQ**](https://github.com/Imranbasha31/ApproveIQ) | Digital leave management with role-based access, multi-stage approvals and status tracking. | React, TypeScript, Node.js, Express, SQL Server |
-| [**Student Result Management System**](https://github.com/Imranbasha31/Student-Result-Management-System-) | Desktop application to manage student records and view results. | Java, Swing, AWT, JDBC, MySQL |
-| [**JobPilot AI**](https://github.com/Imranbasha31/JobPilotAI) | Android job-search and application-tracking assistant; currently in development. | Kotlin, Jetpack Compose, Room, FastAPI |
-| [**Developer Portfolio**](https://github.com/Imranbasha31/ImranBashaDevPortfolio) | Personal portfolio showcasing my background, skills and projects. | React, TypeScript, Tailwind CSS, Vite |
+| 🔗 [**LinkMetrics API**](https://github.com/Imranbasha31/linkmetrics-api) | URL shortener with custom aliases, link expiry, click analytics & referrer tracking. Base62 short codes, clean JSON errors, Docker + CI. | Java 17 · Spring Boot 3 · JPA · H2/MySQL |
+| 🤖 [**HireReady Spring AI**](https://github.com/Imranbasha31/hireready-spring-ai) | AI resume-vs-job-description matcher with match score, missing-skill detection & interview-question generator. Runs fully free on local Ollama. | Java 21 · Spring Boot 4 · Spring AI · Ollama |
+| ✅ [**ApprovIQ**](https://github.com/Imranbasha31/ApproveIQ) | Digital leave-approval system with Employee / Manager / HR role-based access and multi-stage approvals. 50+ test scenarios, 8 critical bugs fixed. | Java · Spring Boot · Hibernate · MongoDB · REST |
+| 🎓 [**Student Result Management**](https://github.com/Imranbasha31/Student-Result-Management-System-) | Desktop app with Admin/Student portals and full CRUD through JDBC PreparedStatements. | Java · Swing/AWT · JDBC · MySQL |
+| 🌐 [**Developer Portfolio**](https://imran-basha-dev-portfolio.vercel.app/) | Minimal, fast personal portfolio with dark/light mode, project case studies & skills marquee. | HTML · CSS · JavaScript · Vercel |
 
-## What I'm working toward
+<div align="center">
 
-- Designing robust REST APIs with Spring Boot and relational databases.
-- Practicing data structures, algorithms and backend system design.
-- Improving automated testing, containerized deployment and documentation.
+[![LinkMetrics API](https://github-readme-stats.vercel.app/api/pin/?username=Imranbasha31&repo=linkmetrics-api&theme=tokyonight&hide_border=true)](https://github.com/Imranbasha31/linkmetrics-api)
+[![HireReady Spring AI](https://github-readme-stats.vercel.app/api/pin/?username=Imranbasha31&repo=hireready-spring-ai&theme=tokyonight&hide_border=true)](https://github.com/Imranbasha31/hireready-spring-ai)
 
-## GitHub activity
+</div>
 
-[Explore my repositories](https://github.com/Imranbasha31?tab=repositories) · [View contributions](https://github.com/Imranbasha31#contribution-activity)
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Imranbasha31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imranbasha31&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Imranbasha31&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+---
+
+## 🎯 Currently Focused On
+
+- 🏗️ Designing **robust REST APIs** and backend system design
+- 🧩 **DSA practice** — pattern-based problem solving for interviews
+- ☁️ **Docker, Kubernetes, CI/CD** and cloud-native development
+- 🧪 Stronger **automated testing** with JUnit & API test design
 
 ---
 
 <div align="center">
 
-**Build. Learn. Improve. Repeat.**
+### 💬 Let's Connect
 
-📍 Chennai, India · [Connect on LinkedIn](https://www.linkedin.com/in/imranbasha021)
+📍 Chennai, India · ✉️ [bashaimran021@gmail.com](mailto:bashaimran021@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/imranbasha021) · 🌐 [Portfolio](https://imran-basha-dev-portfolio.vercel.app/)
+
+**Build. Test. Learn. Improve. Repeat.** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
