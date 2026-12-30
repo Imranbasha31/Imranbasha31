@@ -65,7 +65,7 @@ interview-question generation. Runs fully free on a local Ollama model.
 
 `Java 21` · `Spring Boot 4` · `Spring AI` · `Ollama` · `REST APIs`
 
-### [ApprovIQ](https://github.com/Imranbasha31/ApproveIQ)
+### [ApproveIQ](https://github.com/Imranbasha31/ApproveIQ)
 Digital leave approval system with Employee, Manager and HR role-based access through
 clean RESTful APIs. 50+ API test scenarios, 8 critical defects resolved, 100% data accuracy.
 
